@@ -1,8 +1,8 @@
 class Agenticfrog < Formula
   desc "Explore Codex and DeepSeek turn timing and overlap locally"
   homepage "https://github.com/legchikov/homebrew-tap"
-  url "https://github.com/legchikov/homebrew-tap/releases/download/v0.1.0/agenticfrog-0.1.0.pyz", using: :nounzip
-  sha256 "ff313dc820d090f134d725ffea2dc4de61172e017651dcc7fe928fe4e3ca355e"
+  url "https://github.com/legchikov/homebrew-tap/releases/download/v0.1.1/agenticfrog-0.1.1.pyz", using: :nounzip
+  sha256 "019b4e1977cc3592885b24b7d94aa9f8924369d3dd23a01947259fa1276a1d18"
 
   depends_on :macos
   depends_on "python@3.14"
